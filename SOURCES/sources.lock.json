@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Class-XSAccessor-1.19.tar.gz",
+      "gost12": "e0f3bee1742d4f769ad2ca4ff91124a8920dee268f6c6cce5c5962fbd33a0d0e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Class-XSAccessor-1.19.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/S/SM/SMUELLER/Class-XSAccessor-1.19.tar.gz",
+      "sha256": "99c56b395f1239af19901f2feeb125d9ecb4e351a0d80daa9529211a4700a6f2",
+      "size": 80786,
+      "token": "https://cpan.metacpan.org/authors/id/S/SM/SMUELLER/Class-XSAccessor-1.19.tar.gz",
+      "wanted": "Class-XSAccessor-1.19.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Class-XSAccessor",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.19-1",
+    "name": "perl-Class-XSAccessor",
+    "release": "1",
+    "version": "1.19"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Class-XSAccessor.spec",
+    "gost12": "5d973a8d3b672f9b40f5baf4661a0fce3740f054f4870facd2dec269140092ad",
+    "preprocessed_sha256": "4107e9f2071c1cbd23a743780e0262a7a43c7e01fcca587e21753e3053e92b65",
+    "sha256": "96b6f461b385f12a58f32f82d810dcf09131c98e16dd32fbaae5ca2ba101cbc5"
+  }
+}

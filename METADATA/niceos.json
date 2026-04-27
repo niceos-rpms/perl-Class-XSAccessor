@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-class-xsaccessor:perl-class-xsaccessor:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(Data::Dumper)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::Harness)",
+      "perl(Test::More)",
+      "perl(Time::HiRes)",
+      "perl(XSLoader)",
+      "perl(constant)",
+      "perl(strict)",
+      "perl(threads)",
+      "perl(warnings)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Test::Harness)",
+      "perl-Class-XSAccessor = 1.19-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Class-XSAccessor@1.19-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "663a2f2c3d53d43c7cdce8b96b49cc921278b075e71d62472dce183cf425333a",
+  "metadata_format": 2,
+  "package_dir": "perl-Class-XSAccessor",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Class-XSAccessor.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Class-XSAccessor-1.19.tar.gz",
+        "gost12": "e0f3bee1742d4f769ad2ca4ff91124a8920dee268f6c6cce5c5962fbd33a0d0e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Class-XSAccessor-1.19.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/S/SM/SMUELLER/Class-XSAccessor-1.19.tar.gz",
+        "sha256": "99c56b395f1239af19901f2feeb125d9ecb4e351a0d80daa9529211a4700a6f2",
+        "size": 80786,
+        "token": "https://cpan.metacpan.org/authors/id/S/SM/SMUELLER/Class-XSAccessor-1.19.tar.gz",
+        "wanted": "Class-XSAccessor-1.19.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.19-1",
+    "gost12": "5d973a8d3b672f9b40f5baf4661a0fce3740f054f4870facd2dec269140092ad",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Class-XSAccessor",
+    "preprocessed_sha256": "4107e9f2071c1cbd23a743780e0262a7a43c7e01fcca587e21753e3053e92b65",
+    "release": "1",
+    "sha256": "96b6f461b385f12a58f32f82d810dcf09131c98e16dd32fbaae5ca2ba101cbc5",
+    "summary": "Fast XS accessors without run-time compilation",
+    "url": "https://metacpan.org/release/Class-XSAccessor",
+    "version": "1.19"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
